@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ACS Aviation | Charter & Air Services</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: #0b1220;
+      color: #ffffff;
+      line-height: 1.6;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background: rgba(255,255,255,0.03);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      color: #ffffff;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: 500;
+      opacity: 0.8;
+    }
+
+    nav a:hover {
+      opacity: 1;
+    }
+
+    .hero {
+      height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+      background: radial-gradient(circle at top, #1a2a4a, #0b1220);
+    }
+
+    .hero h1 {
+      font-size: 52px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 700px;
+      opacity: 0.85;
+    }
+
+    .btn {
+      margin-top: 30px;
+      padding: 12px 25px;
+      background: #2f80ed;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .btn:hover {
+      background: #1f6fd6;
+    }
+
+    section {
+      padding: 80px 60px;
+    }
+
+    .section-title {
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      padding: 20px;
+      border-radius: 12px;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+    }
+
+    .contact {
+      background: #0f1b33;
+      border-radius: 12px;
+      padding: 40px;
+      text-align: center;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      font-size: 14px;
+      opacity: 0.6;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 10px;
+        padding: 20px;
+      }
+
+      .hero h1 {
+        font-size: 36px;
+      }
+
+      section {
+        padding: 60px 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">ACS AVIATION</div>
+    <nav>
+      <a href="#servicios">Servicios</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Private Aviation Solutions</h1>
+    <p>
+      Charter aéreo, transporte ejecutivo y soluciones logísticas para clientes corporativos y privados.
+      Seguridad, eficiencia y alcance global.
+    </p>
+    <a class="btn" href="#contacto">Solicitar Cotización</a>
+  </section>
+
+  <section id="servicios">
+    <h2 class="section-title">Servicios</h2>
+
+    <div class="services">
+      <div class="card">
+        <h3>Charter Privado</h3>
+        <p>Vuelos privados personalizados para ejecutivos y clientes VIP.</p>
+      </div>
+
+      <div class="card">
+        <h3>Air Logistics</h3>
+        <p>Transporte aéreo especializado para carga crítica y operaciones remotas.</p>
+      </div>
+
+      <div class="card">
+        <h3>Medical Flights</h3>
+        <p>Servicios MEDEVAC con tiempos de respuesta rápidos y seguridad total.</p>
+      </div>
+
+      <div class="card">
+        <h3>Ferry Flights</h3>
+        <p>Traslado de aeronaves a nivel internacional con tripulación experta.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="nosotros">
+    <h2 class="section-title">Sobre Nosotros</h2>
+    <p>
+      ACS Aviation nace con el objetivo de brindar soluciones aéreas flexibles, seguras y eficientes.
+      Nos especializamos en operaciones privadas, logísticas y corporativas, adaptándonos a cada misión
+      con precisión operativa y estándares internacionales.
+    </p>
+  </section>
+
+  <section id="contacto">
+    <h2 class="section-title">Contacto</h2>
+
+    <div class="contact">
+      <p>¿Listo para volar con nosotros?</p>
+      <p style="margin-top:10px;">WhatsApp: +51 977 550 708</p>
+      <p>Email: contacto@acsaviation.com</p>
+      <a class="btn" style="margin-top:20px;" href="https://wa.me/51977550708" target="_blank">
+        Hablar por WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 ACS Aviation. All rights reserved.
+  </footer>
+
+</body>
+</html>
